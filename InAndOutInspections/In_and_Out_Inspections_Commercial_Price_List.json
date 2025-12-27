@@ -1,0 +1,51 @@
+{
+  "base_sticker_fee": 35,
+  "notice": "All prices include the $35 Massachusetts state inspection sticker fee.",
+  "pricing": {
+    "trucks": {
+      "box_truck_under_10000_lbs": 35,
+      "utility_service_truck": 160,
+      "dump_truck": 195,
+      "tow_truck": 195,
+      "garbage_refuse_truck": 220
+    },
+    "trailers": {
+      "tractor_unit": 195,
+      "standard_trailer": 195,
+      "flatbed_trailer": 195,
+      "equipment_trailer": 195,
+      "lowboy_trailer": 220
+    },
+    "passenger_commercial": {
+      "passenger_van_9_15": 145
+    },
+    "emergency_municipal": {
+      "fire_engine": 220,
+      "ladder_truck": 245,
+      "ambulance": 195,
+      "municipal_plow_truck": 195
+    },
+    "construction_offroad": {
+      "excavator": 35,
+      "bulldozer": 35,
+      "skid_steer": 35,
+      "other_offroad": 35
+    }
+  },
+  "fleet_discounts": {
+    "35_plus": "10%",
+    "50_plus": "20%",
+    "conditions": [
+      "Fleet must consist primarily of vehicles priced above the $35 base inspection",
+      "Fleets made up mostly or entirely of $35-only inspections are not eligible",
+      "Discount applied as a single line-item credit",
+      "Not combinable with other promotions"
+    ]
+  },
+  "additional_charges": {
+    "travel_within_25_miles": 50,
+    "travel_beyond_25_miles_per_mile": 0.65,
+    "after_hours_weekend": "20% surcharge",
+    "rush_service": 75
+  }
+}
